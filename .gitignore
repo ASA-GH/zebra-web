@@ -43,3 +43,12 @@ next-env.d.ts
 # Intellij
 *.iml
 .idea
+
+# Documentation
+NOTES.md
+TASKS.md
+docs/*
+!docs/reference/
+scripts/
+AGENTS.md
+CLAUDE.md

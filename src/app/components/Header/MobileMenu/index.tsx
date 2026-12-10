@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Dispatch, SetStateAction } from "react";
 
 import {
   mobileMenu,
@@ -21,7 +22,7 @@ const MOBILE_NAV_LINKS = [
   { href: "/contact-us", label: "Contact us" },
 ] as const;
 
-export function MobileMenu({ menuOpen, setMenuOpen }: Readonly<{ menuOpen: boolean, setMenuOpen: Function }>) {
+export function MobileMenu({ menuOpen, setMenuOpen }: Readonly<{ menuOpen: boolean; setMenuOpen: Dispatch<SetStateAction<boolean>> }>) {
 
   return (
     <nav

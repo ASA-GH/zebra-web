@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { Dispatch, SetStateAction } from "react";
 
 import {
   searchBtn,
@@ -12,7 +13,7 @@ import { Search } from "@/app/components/Header/RightSide/Search";
 import { MyAccount } from "@/app/components/Header/RightSide/MyAccount";
 import { Cart } from "@/app/components/Header/RightSide/Cart";
 
-export function RightSide({ menuOpen, setMenuOpen }: Readonly<{ menuOpen: boolean, setMenuOpen: Function }>) {
+export function RightSide({ menuOpen, setMenuOpen }: Readonly<{ menuOpen: boolean; setMenuOpen: Dispatch<SetStateAction<boolean>> }>) {
 
   return (
     <div className={rightSide}>

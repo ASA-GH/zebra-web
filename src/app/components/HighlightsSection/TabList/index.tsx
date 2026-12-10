@@ -4,7 +4,7 @@ import { TABS } from "@/app/components/HighlightsSection/data";
 
 interface TabListProps {
   activeTab: string;
-  switchTab: Function;
+  switchTab: (key: string) => void;
 }
 
 export function TabList({ activeTab, switchTab }: Readonly<TabListProps>) {
